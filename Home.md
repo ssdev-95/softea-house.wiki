@@ -7,8 +7,13 @@ That's where _**SofTea House**_ comes into play!
 
 As of now, the whole project will consist of 2~3 parts, the _Backend/Api_ and the _Frontend_.
 
-Starting with the _Backend_, the entities will be defined in the shape of some abstractions, initially: the customer, the product, the order, and the deliver.
-
 The _Frontend_ details shall be discussed in a later moment, _TBD_.
 
-> More details later this year!!  :X
+Starting with the _Backend_, the entities will be defined in the shape of some abstractions, initially: the customer, the product, the order, and the deliver. More regarding entities shall be discussed in a proper space.
+
+**Features may include:**
+
+* order placing and checkout
+* authentication
+* product showcase
+* deliver status follow-up
