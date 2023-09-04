@@ -27,7 +27,7 @@
   - order item id
   - customer id
   - order status
-  - total() (_**a method that returns the total price of all items in a given order**)
+  - total (_**a method that returns the total price of all items in a given order**)
 
 \- Order Item
   - product id
