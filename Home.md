@@ -16,4 +16,6 @@ Starting with the _Backend_, the entities will be defined in the shape of some a
 * order placing and checkout
 * authentication
 * product showcase
+* order shipmment queue
 * deliver status follow-up
+* role based content
